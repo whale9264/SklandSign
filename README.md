@@ -97,6 +97,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -Python "C:\Python313\python.
 
 本项目涉及的名称、商标、图标、界面截图等知识产权归各自权利人所有。**如有侵权，请及时通过 GitHub Issues 联系，我们将在核实后第一时间处理或删除相关内容。**
 
+如在使用中遇到 Bug 或有改进建议，欢迎通过 [GitHub Issues](https://github.com/whale9264/SklandSign/issues) 提交反馈。
+
 ## 致谢与许可
 
 - 协议实现与设备标识逻辑源自开源项目 **skyland-auto-sign**，作者 xxyz30，MIT License。
